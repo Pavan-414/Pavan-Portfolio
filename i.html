@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavan Marisetty | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; background:white;}
+    header {position: fixed; top: 0; width: 100%; background: black; color: #fff; z-index: 999; box-shadow:0 2px 8px rgba(0,0,0,0.2);}
+    nav {display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: auto; padding: 1rem;}
+    nav h1 {font-size: 1.5rem; font-weight:700;}
+    nav a {color: #fff; text-decoration: none; margin: 0 15px; font-weight: 500; transition: color 0.3s;}
+    nav a:hover {color: #f9d342;}
+    .hero {height: 100vh; background: black; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: #fff; padding: 0 20px;}
+    .hero img {width:140px; height:170px; border-radius:50%; object-fit:cover; margin-bottom:20px; border:4px solid #f9d342;}
+    .hero h1 {font-size: 2.2rem; margin-bottom: 0.5rem;}
+    .hero p {font-size: 1.1rem; max-width:600px; margin-bottom: 1.5rem;}
+    .btn {background: #f9d342; color: #0d253f; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: 600; margin: 5px; display: inline-block; transition: all 0.3s;}
+    .btn:hover {background: #fff; color:#0d253f;}
+    section {max-width: 1100px; margin: auto; padding: 80px 20px;}
+    section h2 {text-align: center; font-size: 2rem; margin-bottom: 10px; color: #0d253f;}
+    section .summary {text-align:center; max-width:700px; margin:0 auto 40px; color:black; font-size:1rem;}
+    .skills-list {display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 20px;}
+    .skill {background: greenyellow; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align:center;}
+    .projects-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;}
+    .project {background: mediumturquoise; padding: 15px; border-radius: 10px; text-align: left; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .project h3 {margin-bottom:8px;}
+    .project ul {margin-left:20px; color:#555;}
+    .experience-item {margin-bottom:20px; background:deepskyblue; padding:15px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    form {display: flex; flex-direction: column; max-width: 600px; margin: auto;}
+    form input, form textarea {padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px;}
+    form button {background: #0d253f; color: #fff; padding: 10px; border: none; border-radius: 5px; cursor: pointer;}
+    form button:hover {background: #f9d342; color: #0d253f;}
+    footer {background: #0d253f; color: #fff; text-align: center; padding: 20px; margin-top:40px;}
+    footer a {color: #f9d342; margin: 0 10px; text-decoration: none;}
+    @media(max-width:768px){.hero h1{font-size:1.6rem;}}
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <h1>Pavan Marisetty</h1>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <!-- Add your profile picture file in place of profile.jpg -->
+  <img src="Passport Photo_Pavan.jpg" alt="Pavan Profile">
+  <h1>Hi, I’m Pavan Marisetty</h1>
+  <p>Technical Support Engineer L1-Apprentice at F5 Networks | Passionate about Networking and Cloud</p>
+  <a href="#resume" class="btn">View Resume</a>
+  <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p class="summary">My name is Pavan Marisetty, and I have completed my Bachelor of Technology (B.Tech) in Electronics and Communication Engineering from SVCET College, Chittoor, Andhra Pradesh, with a CGPA of 8.27. I have strong knowledge in Networking, CCNA, Linux, WLAN/WiFi, AWS Cloud, and basics of DevOps and Python. My strengths include being self-motivated, a smart worker, and always eager to learn and adapt to new technologies. I am driven by my passion for technology and motivated to grow in a role where I can contribute effectively to the organization while building a successful career.</p>
+  <p><strong>Name:</strong> Pavan Marisetty</p>
+  <p><strong>Education:</strong> B.Tech in Electronics & Communication Engineering (2020-2024 with 8.27 CGPA) - Sri Venkateswara College of Engineering & Technology, Chittoor, Andhra Pradesh.</p>
+  <p><strong>Current Role:</strong> Technical Support Engineer L1-Apprentice at F5 Networks</p>
+</section>
+
+<section class="skills" id="skills">
+  <h2>Skills</h2>
+  <p class="summary">Here are my technical skills categorized by domains I specialize in.</p>
+  <div class="skills-list">
+    <div class="skill">Operating Systems: Red Hat Linux</div>
+    <div class="skill">Programming: Python</div>
+    <div class="skill">Networking: CCNA, WLAN/Wi-Fi Fundamentals</div>
+    <div class="skill">Cloud: AWS</div>
+    <div class="skill">Version Control: GitHub</div>
+    <div class="skill">Basics of DevOps</div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+  <p class="summary">Some of my key academic projects demonstrating my problem-solving and technical abilities.</p>
+  <div class="projects-grid">
+    <div class="project">
+      <h3>Advanced Driver Monitoring System</h3>
+      <ul>
+        <li>Developed using Machine Learning to detect driver drowsiness and alert the user.</li>
+        <li>Integrated sensors and ML algorithms for real-time monitoring.</li>
+        <li>Achieved improved safety results with 90% detection accuracy.</li>
+      </ul>
+    </div>
+    <div class="project">
+      <h3>College Website</h3>
+      <ul>
+        <li>Built a responsive website showcasing college details and resources.</li>
+        <li>Implemented HTML, CSS, and basic JS for interactivity.</li>
+        <li>Enhanced accessibility and user experience for students and staff.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="experience">
+  <h2>Experience</h2>
+  <p class="summary">Professional and training experience enhancing my networking and cloud expertise.</p>
+  <div class="experience-item">
+    <h3>Alethea Communications – WLAN Test Engineer Trainee</h3>
+    <p><strong>Nov 2024 – May 2025</strong></p>
+    <ul>
+      <li>Tested WLAN/Wi-Fi equipment for performance and compliance.</li>
+      <li>Prepared test cases and analyzed wireless networking performance.</li>
+      <li>Collaborated with teams for bug reporting and fixes.</li>
+      <li>Documented reports and provided insights for optimization.</li>
+    </ul>
+  </div>
+  <div class="experience-item">
+    <h3>Cloud Computing Trainee – Besant Technologies</h3>
+    <p><strong>Aug 2024 – Nov 2025</strong></p>
+    <ul>
+      <li>Learned Linux administration and server management.</li>
+      <li>Configured AWS services like EC2, S3, VPCs.</li>
+      <li>Studied networking fundamentals and CCNA concepts.</li>
+      <li>Gained basics of DevOps and version control with GitHub.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="resume" id="resume">
+  <h2>Resume</h2>
+  <p class="summary">Click below to view or download my resume.</p>
+  <!-- Replace resume.pdf with your file name when uploaded in same folder -->
+  <div style="text-align:center;">
+    <a href="Pavan_Resume_F5.pdf" target="_blank" class="btn">View My Resume</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <p class="summary">Feel free to reach out for opportunities or collaboration.</p>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+  <p>Email: marisettypavan03@gmail.com</p>
+  <p>Phone: +91 9603188688</p>
+  <p>LinkedIn: <a href="http://linkedin.com/in/pavan-marisetty-731744226" target="_blank">linkedin.com/in/pavan-marisetty-731744226</a></p>
+  <p>GitHub: <a href="https://github.com/Pavan-414" target="_blank">github.com/Pavan-414</a></p>
+</section>
+
+<footer>
+  <p>Connect: <a href="http://linkedin.com/in/pavan-marisetty-731744226" target="_blank">LinkedIn</a> | <a href="https://github.com/Pavan-414" target="_blank">GitHub</a></p>
+  <p>© 2025 Pavan Marisetty. All Rights Reserved.</p>
+</footer>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({behavior: 'smooth'});
+    });
+  });
+</script>
+</body>
+</html>
